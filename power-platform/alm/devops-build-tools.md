@@ -83,13 +83,13 @@ searching for "Power Platform".
 
 ## Connection to environments
 
-To interact with the Microsoft Power Platform environment, you must establish a connection so the build tool tasks can perform the required actions. Two types of connections are available:
+To interact with the Microsoft Power Platform environment, you must establish a connection so the build tool tasks can perform the required actions. Three types of connections are available:
 
 |Connection type|Description|
 |---------|---------|
 |Service Principal via Workload Identity Federation (recommended)|Uses service principal based authentication via federated credentials.  Recommended for tenants which require multi-factor authentication.|
 |Service principal and client secret|Uses service principal based authentication.|
-|Username/password|A generic service connection with username and password. Does not support users requring multi-factor authentication.|
+|Username/password|A generic service connection with username and password. Does not support users requiring multi-factor authentication.|
 
 ## Configure service connections using a service principal
 
@@ -129,7 +129,7 @@ For example:
 ```powershell
 PS C:\>pac admin create-service-principal --environment d3fcc479-0122-e7af-9965-bde57f69ee1d
 Connected as admin@M365x57236726.onmicrosoft.com
-Successfully assigned user adde6d52-9582-4932-a43a-beca5d182301 to environment d3fcc479-0122-e7af-9965-bde57f69eeld with security role System Administrator
+Successfully assigned user adde6d52-9582-4932-a43a-beca5d182301 to environment d3fcc479-0122-e7af-9965-bde57f69ee1d with security role System Administrator
 Tenant ID                            Application ID                       Client Secret                           Expiration
 2b0463ed-efd7-419d-927d-a9dca49d899c adde6d52-9582-4932-a43a-beca5d182301 beY8Q~JBZ~CBDgIKKBjbZ3g6BofKzoZkYj23Hbf 7/31/2024 4:27:03 PM
 ```
